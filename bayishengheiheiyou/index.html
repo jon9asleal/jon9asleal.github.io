@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嘿嘿呦呦_嘿嘿呦呦品牌官网_嘿呦生活好物社区</title>
+<meta name="description" content="嘿嘿呦呦品牌官网，专注治愈系生活小物与手作好礼。浏览嘿嘿呦呦新品、用户故事与线下活动，发现日常里的小确幸。">
+<meta name="keywords" content="嘿嘿呦呦,嘿嘿呦呦品牌,嘿呦生活,治愈系好物,手作好礼">
+<link rel="canonical" href="https://www.heiheyouyou.example/">
+<meta property="og:title" content="嘿嘿呦呦_嘿嘿呦呦品牌官网_嘿呦生活好物社区">
+<meta property="og:description" content="嘿嘿呦呦品牌官网，专注治愈系生活小物与手作好礼。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.heiheyouyou.example/#org",
+      "name": "嘿嘿呦呦",
+      "url": "https://www.heiheyouyou.example/",
+      "logo": "https://www.heiheyouyou.example/logo.png",
+      "description": "嘿嘿呦呦是一个专注治愈系生活小物与手作好礼的品牌，用轻松可爱的设计陪伴每一个普通日子。",
+      "foundingDate": "2018-06",
+      "sameAs": [
+        "https://weibo.com/heiheyouyou",
+        "https://www.douyin.com/heiheyouyou"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.heiheyouyou.example/#site",
+      "name": "嘿嘿呦呦官网",
+      "url": "https://www.heiheyouyou.example/",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.heiheyouyou.example/#org" }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#ff6b6b;
+    --brand-deep:#d94c5b;
+    --brand-soft:#ffe3e0;
+    --accent:#2f8f9d;
+    --accent-soft:#e3f3f5;
+    --ink:#232a33;
+    --ink-soft:#5b6470;
+    --bg:#fbf7f5;
+    --card:#ffffff;
+    --line:#ece3df;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(35,42,51,.08);
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+  h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+  h3{font-size:1.1rem}
+  p{margin:0 0 1em;color:var(--ink-soft)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  ::selection{background:var(--brand-soft);color:var(--brand-deep)}
+  .wrap{width:min(92%,var(--maxw));margin-inline:auto}
+  .section-pad{padding:clamp(2.6rem,6vw,4.6rem) 0}
+
+  /* header */
+  header.site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(251,247,245,.9);
+    backdrop-filter:saturate(160%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:.7rem 0}
+  .logo{
+    font-weight:800;font-size:1.32rem;letter-spacing:.02em;
+    color:var(--brand-deep);display:flex;align-items:center;gap:.45rem;
+    text-decoration:none;white-space:nowrap;
+  }
+  .logo:hover{text-decoration:none;color:var(--brand)}
+  .logo-dot{
+    width:.75em;height:.75em;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:inline-block;
+  }
+  .nav-toggle{
+    margin-left:auto;display:none;border:1px solid var(--line);background:var(--card);
+    color:var(--ink);border-radius:10px;padding:.4rem .8rem;font-size:.95rem;cursor:pointer;
+  }
+  nav.main-nav{display:flex;gap:.35rem;align-items:center;margin-left:auto;flex-wrap:wrap}
+  nav.main-nav a{
+    padding:.4rem .68rem;border-radius:999px;color:var(--ink);font-size:.95rem;
+  }
+  nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+  nav.main-nav a:active{background:var(--brand);color:#fff}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(140deg,#fff2ee 0%,#f3fbfc 55%,#ffe9e4 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+    align-items:center;padding:clamp(2.2rem,6vw,4rem) 0;
+  }
+  .hero h1 span{color:var(--brand-deep)}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;
+    font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);background:var(--accent-soft);
+    padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero-lead{font-size:1.06rem;color:var(--ink-soft);max-width:38em}
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.98rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(255,107,107,.32)}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand-soft)}
+  .btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+  .hero-figure{
+    border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+    transform:rotate(-1.2deg);
+  }
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+  .hero-stats b{display:block;font-size:1.4rem;color:var(--brand-deep);line-height:1.2}
+  .hero-stats span{font-size:.86rem;color:var(--ink-soft)}
+
+  /* generic grids and cards */
+  .grid{display:grid;gap:1.15rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+  .card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+  .card:hover .thumb img{transform:scale(1.05)}
+  .card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+  .card h3{margin-bottom:.1rem;font-size:1.04rem}
+  .card p{font-size:.92rem;margin-bottom:.55rem}
+  .tag{
+    display:inline-block;font-size:.76rem;font-weight:700;color:var(--accent);
+    background:var(--accent-soft);padding:.12rem .58rem;border-radius:999px;
+  }
+  .meta-row{display:flex;align-items:center;gap:.5rem;margin-top:auto;font-size:.85rem;color:var(--ink-soft)}
+  .like-btn,.fav-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.32rem;transition:all .18s ease;
+  }
+  .like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .like-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .fav-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+  /* search + filter */
+  .toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+  .search-box{display:flex;gap:.45rem;flex:1 1 240px;max-width:420px}
+  input[type=search]{
+    flex:1;padding:.62rem .95rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+  .chip-row{display:flex;gap:.45rem;flex-wrap:wrap}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.38rem .9rem;font-size:.87rem;cursor:pointer;transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip.on{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+  .empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* story split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+  .split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+  .fact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+  .fact-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+  .fact-list li::before{content:"✦";color:var(--brand);font-size:.9rem;line-height:1.8}
+
+  /* timeline */
+  .timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--brand-soft);padding-left:1.4rem;display:grid;gap:1.5rem}
+  .timeline li{position:relative}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.83rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+    background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+  }
+  .timeline time{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.04em}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:.95rem 1.05rem;
+    font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:var(--brand-soft)}
+  .faq-q .mark{color:var(--brand-deep);transition:transform .2s ease;flex:none}
+  .faq-item.open .faq-q .mark{transform:rotate(45deg)}
+  .faq-a{padding:0 1.05rem 1rem;display:none;font-size:.93rem;color:var(--ink-soft)}
+  .faq-item.open .faq-a{display:block}
+
+  /* comments */
+  .comment-list{display:grid;gap:.9rem}
+  .comment{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+  }
+  .comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem}
+  .avatar{
+    width:2.1rem;height:2.1rem;border-radius:50%;flex:none;
+    background:linear-gradient(135deg,var(--brand-soft),var(--accent-soft));
+    display:grid;place-items:center;font-weight:800;color:var(--brand-deep);font-size:.85rem;
+  }
+  .comment-head b{font-size:.93rem}
+  .comment-head time{font-size:.78rem;color:var(--ink-soft);margin-left:auto}
+  .comment p{font-size:.92rem;margin:0}
+
+  /* footer */
+  footer.site-footer{background:#232a33;color:#cfd6dd;padding:clamp(2rem,5vw,3rem) 0 1.4rem}
+  footer.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  footer.site-footer a{color:#e8eef3}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+  .footer-bottom{
+    margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.13);
+    font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9aa6b2;
+  }
+
+  /* floating controls */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:#232a33;color:#fff;padding:.62rem 1.1rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:120;
+    box-shadow:0 8px 24px rgba(0,0,0,.2);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #backTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:110;
+    width:2.7rem;height:2.7rem;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--brand-deep);font-size:1.05rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  }
+  #backTop.show{opacity:1;pointer-events:auto}
+  #backTop:hover{transform:translateY(-3px)}
+
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+    .hero-figure{transform:none}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    nav.main-nav{
+      display:none;width:100%;flex-direction:column;align-items:stretch;
+      margin-left:0;padding:.4rem 0 .6rem;gap:.15rem;
+    }
+    nav.main-nav.open{display:flex}
+    nav.main-nav a{padding:.62rem .8rem;border-radius:10px}
+    .nav-toggle{display:inline-block}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+    .footer-grid{grid-template-columns:1fr}
+    .section-pad{padding:2.2rem 0}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="嘿嘿呦呦 首页"><span class="logo-dot" aria-hidden="true"></span>嘿嘿呦呦</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#goods">好物图鉴</a>
+      <a href="#brand">品牌故事</a>
+      <a href="#news">嘻嘻快报</a>
+      <a href="#story">用户故事</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Since 2018 · 治愈系生活美学</span>
+        <h1 id="hero-title">把一声“<span>嘿嘿呦呦</span>”装进日常里的小美好</h1>
+        <p class="hero-lead">
+          嘿嘿呦呦是一个从小作坊长起来的生活好物品牌。我们相信，日子再普通，也值得被一声轻快的“嘿嘿呦呦”点亮。
+          从一杯热可可的温度，到书桌上一枚小小的陶杯，我们用可触摸的质感，陪你度过每个认真生活的瞬间。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#goods">逛逛好物图鉴</a>
+          <a class="btn btn-ghost" href="#brand">听听品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>款原创好物</span></div>
+          <div><b>2600+</b><span>位共创伙伴</span></div>
+          <div><b>18</b><span>座城市线下市集</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=70"
+             alt="暖色灯光下的陶杯与手作小物，代表嘿嘿呦呦治愈系生活好物" width="1000" height="700" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section-pad" id="goods" aria-labelledby="goods-title">
+    <div class="wrap">
+      <span class="eyebrow">好物图鉴</span>
+      <h2 id="goods-title">嘿嘿呦呦好物图鉴：让生活轻快一点的小物</h2>
+      <p>我们挑选每一件嘿嘿呦呦的产品，都遵循三个原则：摸起来舒服、用起来顺手、看起来会笑。下面这些今年主推的好物，覆盖早餐、书桌、出行与睡眠四个日常场景。你可以搜索关键词，或按场景标签筛选，快速找到想要的那一件。</p>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索好物</label>
+          <input type="search" id="searchInput" placeholder="搜索：陶杯、早安、晚安、出行…" aria-label="搜索嘿嘿呦呦好物">
+        </div>
+        <div class="chip-row" role="group" aria-label="按场景筛选">
+          <button class="chip on" data-filter="all">全部</button>
+          <button class="chip" data-filter="早餐">早餐</button>
+          <button class="chip" data-filter="书桌">书桌</button>
+          <button class="chip" data-filter="出行">出行</button>
+          <button class="chip" data-filter="晚安">晚安</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="goodsGrid">
+        <article class="card" data-cat="早餐" data-keyword="陶杯 热可可 早安">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=70" alt="嘿嘿呦呦手作粗陶早安杯，盛着热可可" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">早餐</span>
+            <h3>早安粗陶杯 · 暖手款</h3>
+            <p>杯壁厚实，捧在手里像握住一颗小太阳。杯底有手写的嘿呦印记，每天第一口热饮都变得郑重。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like>♡ 点赞 <span class="num">326</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="书桌" data-keyword="台灯 书桌 夜读">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=70" alt="嘿嘿呦呦小夜灯照亮书桌一角" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">书桌</span>
+            <h3>呦呦暖光小台灯</h3>
+            <p>三档暖光可调，光线柔和不刺眼。适合夜读、写手账，也适合什么都不做，只发呆半小时。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like>♡ 点赞 <span class="num">214</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="出行" data-keyword="帆布包 出行 通勤">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70" alt="嘿嘿呦呦厚棉帆布通勤包" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">出行</span>
+            <h3>嘿呦厚棉通勤帆布包</h3>
+            <p>加厚棉布不塌肩，内袋分格能放下笔记本、水杯和雨伞。印着小声的“嘿嘿呦呦”，只在熟人之间认得出。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like>♡ 点赞 <span class="num">409</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="晚安" data-keyword="香薰 晚安 睡眠">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1602874801006-e26c4c1b1b1b?auto=format&fit=crop&w=800&q=70" alt="嘿嘿呦呦无火香薰放在床头柜上" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">晚安</span>
+            <h3>晚安无火香薰</h3>
+            <p>雪松与橙花的组合，气味干净不外扩。睡前点亮一小段安静，让房间慢慢学会深呼吸。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like>♡ 点赞 <span class="num">178</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="书桌" data-keyword="手账 笔记本 文具">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=800&q=70" alt="嘿嘿呦呦手账本与彩色纸胶带铺在桌面" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">书桌</span>
+            <h3>呦呦手账礼盒</h3>
+            <p>内含裸脊手账本、五色纸胶带与一支软毛笔。每一页都留白得刚刚好，等你写上今天发生了什么。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like>♡ 点赞 <span class="num">265</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="早餐" data-keyword="早餐 餐盘 面包">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=800&q=70" alt="嘿嘿呦呦奶油色早餐盘盛放面包与水果" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">早餐</span>
+            <h3>奶油色早餐盘</h3>
+            <p>哑光釉面不反光，边缘微微上翘，装吐司、酸奶或煎蛋都稳妥。拍照时上镜，洗盘子也不费劲。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-like>♡ 点赞 <span class="num">301</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的嘿嘿呦呦好物，换个关键词试试，比如“陶杯”“晚安”“手账”。</p>
+    </div>
+  </section>
+
+  <section class="section-pad" id="brand" style="background:linear-gradient(180deg,#fff9f7,#f3fbfc)" aria-labelledby="brand-title">
+    <div class="wrap">
+      <span class="eyebrow">品牌故事</span>
+      <h2 id="brand-title">从一间六平米的出租屋，到十八座城市的小集市</h2>
+      <div class="split">
+        <div>
+          <p>2018 年，两个对生活有点执拗的年轻人在城中村的出租屋里支起了第一张工作台。他们把多余的旧T恤做成杯垫，把碎布缝成小袋子，然后在纸条上写下一句笨拙的招呼：嘿嘿呦呦。</p>
+          <p>谁也没想到，这句话会变成一个小小的品牌，然后变成许多陌生人之间的暗号。如今，嘿嘿呦呦依然坚持小批量生产，每一件都经过手工检验，宁可出货慢一点，也不愿让不值得的东西被寄出去。</p>
+          <ul class="fact-list">
+            <li>坚持原创设计，所有图案由内部设计组手工绘制</li>
+            <li>合作工厂均为小规模工坊，愿意为一只杯子等两个月</li>
+            <li>包装采用可降解纸材，减少一次性塑料的使用</li>
+            <li>每年举办线下市集，把用户请来当面说一声“嘿呦”</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=70"
+               alt="嘿嘿呦呦工作室里摆放布料与手作工具的工作台" loading="lazy">
+        </figure>
+      </div>
+
+      <h3 style="margin-top:2.2rem">发展时间线</h3>
+      <ol class="timeline">
+        <li><time datetime="2018-06">2018 年 6 月</time><p>第一只嘿呦陶杯烧制出窑，被熟人抢购一空，品牌雏形诞生。</p></li>
+        <li><time datetime="2020-09">2020 年 9 月</time><p>线上官方店上线，全年累计交付超过 1.2 万件好物。</p></li>
+        <li><time datetime="2022-04">2022 年 4 月</time><p>首个城市快闪市集在杭州举办，三天迎来 3000 位见面打招呼的人。</p></li>
+        <li><time datetime="2024-11">2024 年 11 月</time><p>推出「晚安计划」，把一部分香薰收入用于社区夜间照明公益。</p></li>
+        <li><time datetime="2026-08">2026 年 8 月</time><p>嘿嘿呦呦新系列「小确幸日常」发布，共 24 款单品，走向第十八座城市。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section-pad" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <span class="eyebrow">嘻嘻快报</span>
+      <h2 id="news-title">嘿嘿呦呦最近在忙这些事</h2>
+      <p>品牌动态、新品预告与线下活动，都在这里第一时间更新。我们把它们写成短小的快报，读起来不费力。</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="嘿嘿呦呦新品发布会的展示台与暖光灯" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">新品预告</span>
+            <h3>「小确幸日常」系列 12 月开售</h3>
+            <p>二十四件单品围绕“下班后的两小时”展开，涵盖餐具、香氛与文具。首批将在官网与三家线下店同步上架。</p>
+            <div class="meta-row"><span class="meta-row" style="margin:0">2026-11-28</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=70" alt="嘿嘿呦呦冬季市集上手作摊位与顾客交流" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">线下活动</span>
+            <h3>冬季“嘿呦市集”第五站落地成都</h3>
+            <p>十二月每个周末开放，现场可以体验拉坯、盖章与手工包装。到场的伙伴还能领取一张手写感谢卡。</p>
+            <div class="meta-row"><span class="meta-row" style="margin:0">2026-11-19</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1585399000684-d2f72660f092?auto=format&fit=crop&w=800&q=70" alt="嘿嘿呦呦环保包装纸与棉绳打包的包裹" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">品牌动态</span>
+            <h3>包装全面换用可降解纸材</h3>
+            <p>自今年十一月起，全部订单改用未漂白纸盒与棉绳封口，尽量减少一次性塑料的使用，这是我们的小小坚持。</p>
+            <div class="meta-row"><span class="meta-row" style="margin:0">2026-11-06</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="story" style="background:#fff" aria-labelledby="story-title">
+    <div class="wrap">
+      <span class="eyebrow">用户故事</span>
+      <h2 id="story-title">他们把嘿嘿呦呦带回了自己的生活</h2>
+      <p>这些年收到过很多留言，我们挑出几条放在这里。它们不长，但足够真实。</p>
+
+      <div class="split" style="margin-top:1.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=900&q=70"
+               alt="用户用嘿嘿呦呦陶杯在窗边享受午后咖啡" loading="lazy">
+        </figure>
+        <div>
+          <p>“买过三只早安杯，摔了两只，又补了两只。现在早上的第一件事就是先把它捧在手里，热一热再喝。它让我觉得自己有在认真生活。”——杭州，阿栗</p>
+          <p>“通勤帆布包用了两年，洗得发白但更喜欢了。里面的分格太实用，塞得下我一天的情绪和一台电脑。”——广州，小满</p>
+          <p>“给考研的朋友送了一套手账礼盒，她说每天写一页像是在和自己打招呼，嘿呦嘿呦地就把难熬的日子走完了。”——南京，木子</p>
+          <p>如果你也有和嘿嘿呦呦有关的故事，欢迎参加每月的「嘿呦来信」征集，被选中的来信会出现在官网与市集现场。</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2rem">评论区</h3>
+      <div class="comment-list">
+        <div class="comment">
+          <div class="comment-head"><span class="avatar">栗</span><b>阿栗</b><time>2026-11-30</time></div>
+          <p>新的一年希望嘿嘿呦呦多出一些适合冬天的小毯子和桌面收纳，简简单单就很好看。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><span class="avatar">满</span><b>小满</b><time>2026-11-27</time></div>
+          <p>市集可以多安排几场手工体验吗？去年拉着朋友去拉坯，玩到收摊都舍不得走。</p>
+        </div>
+        <div class="comment" id="moreComment" hidden>
+          <div class="comment-head"><span class="avatar">木</span><b>木子</b><time>2026-11-24</time></div>
+          <p>香薰的味道很克制，睡前点一会儿，房间就安静下来了。希望出补充装，环保也省心。</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.1rem">
+        <button class="btn btn-ghost" id="expandComments">展开更多评论</button>
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">关于嘿嘿呦呦，你可能想问</h2>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">嘿嘿呦呦的名字是什么意思？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>它只是两个创始人在厨房里的口头禅，意思是“还好，还行”。后来我们觉得，生活里大部分日子正是这种状态，值得被温和地承认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产品是手工制作的吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>陶瓷、布艺与木作类均由合作工坊小批量手工完成，因此每件会存在细微差异。这正是一物一物的证据，不影响使用与美观。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参加线下市集？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>关注官网“嘻嘻快报”中的活动日期，现场无需门票可直接进入。手工体验名额有限，会提前一周开放预约。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以定制礼盒或企业订单吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>支持，但我们更建议在三十件以内的量。定制需要提前一个月沟通，方便工坊安排排产，也方便我们写一张像样的卡片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">购买后发现不合适怎么办？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>未使用的商品在签收后七天内可申请退换。手工陶杯如遇运输破损，拍照联系客服即可补发，不必寄回。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="contact" style="background:linear-gradient(180deg,#f3fbfc,#fff9f7)" aria-labelledby="contact-title">
+    <div class="wrap">
+      <span class="eyebrow">联系我们</span>
+      <h2 id="contact-title">来，和嘿嘿呦呦打个招呼</h2>
+      <div class="grid grid-2">
+        <div>
+          <p>如果你对产品、合作或线下活动有想法，欢迎通过以下方式找到我们。工作日通常会在两个工作日内回复，遇到市集期间可能稍慢一点，请多见谅。</p>
+          <ul class="fact-list">
+            <li>邮箱：hello@heiheyouyou.example</li>
+            <li>线下体验店：杭州市拱墅区小河东路 22 号</li>
+            <li>开放时间：周二至周日 11:00–20:00</li>
+            <li>合作与媒体：请在邮件标题注明「嘿呦合作」</li>
+          </ul>
+        </div>
+        <figure style="margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)">
+          <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=70"
+               alt="嘿嘿呦呦线下体验店入口与木质门头" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>嘿嘿呦呦</h4>
+        <p style="color:#b8c2cc;font-size:.9rem">专注治愈系生活小物与手作好礼。用一声轻快的招呼，陪你把普通的日子过得认真一点。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#goods">好物图鉴</a></li>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#news">嘻嘻快报</a></li>
+          <li><a href="#story">用户故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#contact">退换说明</a></li>
+          <li><a href="#contact">合作洽谈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <ul>
+          <li>微博：@嘿嘿呦呦</li>
+          <li>小红书：嘿嘿呦呦</li>
+          <li>抖音：嘿嘿呦呦</li>
+          <li>公众号：嘿呦生活</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 嘿嘿呦呦 版权所有</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  document.querySelectorAll('[data-like]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var num = btn.querySelector('.num');
+      var on = btn.classList.toggle('on');
+      var v = parseInt(num.textContent, 10);
+      num.textContent = on ? v + 1 : v - 1;
+      btn.firstChild.nodeValue = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      if (on) showToast('感谢你的点赞，嘿嘿呦呦收到啦');
+    });
+  });
+
+  document.querySelectorAll('[data-fav]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#goodsGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter() {
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keyword')).toLowerCase();
+      var matchCat = activeCat === 'all' || cat === activeCat;
+      var matchQ = !q || text.indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  var expandBtn = document.getElementById('expandComments');
+  var moreComment = document.getElementById('moreComment');
+  expandBtn.addEventListener('click', function () {
+    var hidden = moreComment.hidden;
+    moreComment.hidden = !hidden;
+    expandBtn.textContent = hidden ? '收起评论' : '展开更多评论';
+  });
+
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('链接已复制，快分享给朋友吧');
+      }).catch(function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 420) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, { passive: true });
+  backTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
